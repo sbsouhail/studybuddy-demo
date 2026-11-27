@@ -1,0 +1,6 @@
+{
+  "name": "StudyBuddy",
+  "description": "Turn your university course notes into a 10-question multiple-choice quiz grounded strictly in your notes, with short explanations and bilingual French & English support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
